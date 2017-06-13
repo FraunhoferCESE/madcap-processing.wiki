@@ -5,3 +5,4 @@
 
 # JOOQ
  * Setup - https://www.jooq.org/doc/3.9/manual/getting-started/tutorials/jooq-in-7-steps/
+  > If ClassNotFoundException in Step 3, use mysql-connector-java-x.x.x.jar
