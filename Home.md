@@ -1,1 +1,1 @@
-1. Developer guides
+1. [Developer guides](https://github.com/FraunhoferCESE/madcap-processing/wiki/Developer-guides)
