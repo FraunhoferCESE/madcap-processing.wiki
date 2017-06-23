@@ -1,4 +1,6 @@
 # Basics
+> If ClassNotFoundException in Step 3, use mysql-connector-java-x.x.x.jar
+
  + Steps recreated from JOOQ tutorial "Jooq in 7 steps" (https://www.jooq.org/doc/3.9/manual/getting-started/tutorials/jooq-in-7-steps/jooq-in-7-steps-step1/)
 
   + Using open source edition
