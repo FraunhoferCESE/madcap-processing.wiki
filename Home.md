@@ -1,2 +1,2 @@
-1. [Developer guides](https://github.com/FraunhoferCESE/madcap-processing/wiki/Developer-guides)
-2. [Third party developer guides](https://github.com/FraunhoferCESE/madcap-processing/wiki/Third-party-developer-guides)
+1. [Setting up the system](https://github.com/FraunhoferCESE/madcap-processing/wiki/Setting-up-the-system)
+2. [Developer guides](https://github.com/FraunhoferCESE/madcap-processing/wiki/Developer-guides)
