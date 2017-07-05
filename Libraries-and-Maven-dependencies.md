@@ -4,7 +4,8 @@
  * SQL syntax - https://dev.mysql.com/doc/refman/5.7/en/sql-syntax.html
  * JOOQ - https://www.jooq.org/doc/3.9/manual/getting-started/tutorials/jooq-in-7-steps/
   
-## Maven dependencies required _(Update to latest version as required)_
+## Maven dependencies required 
+     _(Update to latest version as required)_
   * MySQL 5.1.41 - RDBMS.
   * JOOQ 3.9.2 - Java library for SQL communication.
   * JSON Simple 1.1 - Parsing JSON file to write into database.
