@@ -7,15 +7,16 @@ JOOQ setup tutorial is available [here](https://www.jooq.org/doc/3.9/manual/gett
 JOOQ creates a database schema to map database tables, its columns, and other relational information. The current code is designed to generate the schema each time the code is built as a maven project.
 
 ### Steps to generate database schema 
-  1. JOOQ's code generator goes in the pom.xml as a plugin under a `<build/>` tag.
-  2. Specify the JDBC URL with the database name.
+  1. JOOQ's code generator is in the `pom.xml` as a plugin under a `<build/>` tag.
+  2. Specify the JDBC URL with the name of the database.
   3. Specify the database name as the input schema.
-  4. Specify the destination for the generated files.
-  5. Run as maven build.
+  4. Specify the destination for the generated files. This is generally a new package in the project so that the generated classes can be accessed easily.
+  5. Right click on `pom.xml` and run as maven build.
 
 ### Steps to generate reference to the generated table
   1. Write only the `createTable()` method by specifying the column titles and constraints.
-  2. Run `pom.xml` as "Maven build". JOOQ will log a list of tables generated on the console.
+  2. Run `pom.xml` as "Maven build". Scroll through the output log and find a list of tables generated.
+     If the table is not generated, `clean` the project and re-run.
   3. Refresh the project by selecting the project and pressing "F5" or the `Refresh` option from the right-click drop-down menu.
   4. The generated tables, schema, and the table records will appear in their respective packages. 
-  5. Static import the table into the required class.
+  5. Static import the table into the required class. 
