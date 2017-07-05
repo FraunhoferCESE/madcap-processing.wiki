@@ -15,7 +15,7 @@ JOOQ creates a database schema to map database tables, its columns, and other re
 
 ### Steps to generate reference to tables in database
   1. Use a `createTable()` method to create a table in the database. Specify the column names and constraints.
-  2. Run `MainDatabaseClass` to execute `createTable()`. 
+  2. Run `MainDatabaseClass` as Java application to execute `createTable()`. 
   2. Run `pom.xml` as "Maven build". Scroll through the output log and find a list of tables generated.
      If the table is not generated, `clean` the project and re-run.
   3. Refresh the project by selecting the project and pressing "F5" or the `Refresh` option from the right-click drop-down menu.
