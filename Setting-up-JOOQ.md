@@ -15,10 +15,11 @@ JOOQ setup tutorial is available [here](https://www.jooq.org/doc/3.9/manual/gett
 5. Right click on pom.xml and run as maven build.
 
 ## Generating reference to tables in database
+ By using the `<input_schema>` in the `pom.xml`, name the database schema.
   1. Use a `createTable()` method to create a table in the database. Specify the column names and constraints.
   2. Run `MainDatabaseClass` as Java application to execute `createTable()`. 
-  2. Run `pom.xml` as "Maven build". Scroll through the output log and find a list of tables generated.
+  2. Run `pom.xml` as "Maven build" to generate table references. Scroll through the output log and find a list of tables that were successfully generated.
      If the table is not generated, `clean` the project and re-run.
   3. Refresh the project by selecting the project and pressing "F5" or the `Refresh` option from the right-click drop-down menu.
-  4. The generated tables, schema, and the table records will appear in their respective packages. 
+  4. The generated tables, schema, and the table records will appear in their respective packages and can be found in the package explorer. The destination path is specified through the `pom.xml` under the `<target><packageNamge>` tags.
   5. Static import the table into the required class. 
