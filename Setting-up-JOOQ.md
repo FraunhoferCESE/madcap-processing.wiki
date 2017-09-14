@@ -8,7 +8,7 @@ JOOQ setup tutorial is available [here](https://www.jooq.org/doc/3.9/manual/gett
 1. The code generator is a part of the `pom.xml`.
 2. Add the three JOOQ open source maven dependencies (JOOQ, JOOQ-Meta, and JOOQ-Codegen).
 3. Add and configure a logger of choice.
-4. JOOQ's code generator is  a plugin under a <build/> tag.
+4. JOOQ's code generator is  a plugin under a '<build/>' tag.
  a. Specify the JDBC URL with the name of the database.
  b. Specify the database name as the input schema.
  c. Specify the destination for the generated files. This is generally a new package in the project so that the generated classes can be accessed easily.
@@ -23,3 +23,7 @@ JOOQ setup tutorial is available [here](https://www.jooq.org/doc/3.9/manual/gett
   3. Refresh the project by selecting the project and pressing "F5" or the `Refresh` option from the right-click drop-down menu.
   4. The generated tables, schema, and the table records will appear in their respective packages and can be found in the package explorer. The destination path is specified through the `pom.xml` under the `<target><packageNamge>` tags.
   5. Static import the table into the required class. 
+
+## Known issues
+ 1. Eclipse might, at times, change the Java JDK compliance level to 1.5 in the build path. This leads to a "Must implement a superclass" error. 
+ In the build path, change the JDK level to 1.8 to rectify the error. 
