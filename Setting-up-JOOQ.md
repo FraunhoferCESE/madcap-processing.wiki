@@ -25,5 +25,5 @@ JOOQ setup tutorial is available [here](https://www.jooq.org/doc/3.9/manual/gett
   5. Static import the table into the required class. 
 
 ## Known issues
- 1. Eclipse might, at times, change the Java JDK compliance level to 1.5 in the build path. This leads to a "Must implement a superclass" error. 
+ 1. Eclipse might, at times, change the Java JDK compliance level to 1.5 in the build path. This leads to a "Must override a superclass method" error. 
  In the build path, change the JDK level to 1.8 to rectify the error. 
